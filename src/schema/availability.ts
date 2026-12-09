@@ -1,6 +1,6 @@
 import {defineField, Path} from 'sanity'
 
-import Availability from '../components/Availability'
+import AvailabilityInput from '../components/AvailabilityInput'
 import {DAYS_OF_THE_WEEK} from '../helpers/data'
 import {AvailabilityDay} from '../helpers/types'
 
@@ -10,7 +10,7 @@ export default defineField({
   type: 'array',
   components: {
     // @ts-ignore
-    input: Availability,
+    input: AvailabilityInput,
   },
   validation: (rule) =>
     rule
