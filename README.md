@@ -1,6 +1,6 @@
 # sanity-plugin-availability
 
-Studio v3 exclusive Schema and Custom Input to indicate and rapidly author availability data.
+Studio v6 and v7 Schema and Custom Input to indicate and rapidly author availability data.
 
 ![Custom input component showing days of the week and available times](https://raw.githubusercontent.com/SimeonGriggs/sanity-plugin-availability/main/img/availability.png)
 
